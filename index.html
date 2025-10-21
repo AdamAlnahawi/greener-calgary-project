@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greener Calgary Project</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f0f8f5;
+      color: #333;
+    }
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    nav {
+      background-color: #3cb371;
+      display: flex;
+      justify-content: center;
+      gap: 2em;
+      padding: 0.5em;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 2em;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #2e8b57;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+    }
+    input, textarea, button {
+      padding: 0.5em;
+      font-size: 1em;
+    }
+    footer {
+      background-color: #2e8b57;
+      color: white;
+      text-align: center;
+      padding: 1em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Greener Calgary Project</h1>
+    <p>Reviving our parks, one cleanup at a time 🌿</p>
+  </header>
+
+  <nav>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#request">Request Cleanup</a>
+    <a href="#founders">Founders</a>
+  </nav>
+
+  <section>
+    <h2>About Us</h2>
+    <p>
+      The Greener Calgary Project is a youth-led nonprofit dedicated to restoring and maintaining public parks across Calgary. 
+      We organize community cleanups, raise awareness about environmental stewardship, and empower residents to take action. 
+      Whether you're looking to volunteer or request a cleanup in your area, we're here to help make Calgary greener.
+    </p>
+  </section>
+
+  <section id="volunteer">
+    <h2>Volunteer to Clean Parks</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="text" placeholder="Preferred Park or Area" />
+      <textarea placeholder="Why do you want to volunteer?" rows="4"></textarea>
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+  <section id="request">
+    <h2>Request a Park Cleanup</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="text" placeholder="Park or Area Name" required />
+      <textarea placeholder="Describe the issue (e.g., litter, graffiti)" rows="4"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section id="founders">
+    <h2>Meet the Founders</h2>
+    <ul>
+      <li>Adam Alnahawi</li>
+      <li>Omar Alnahawi</li>
+      <li>Rayan Alnahawi</li>
+      <li>Mika Salem</li>
+      <li>Akram Jomaa</li>
+      <li>Kerem Kalemli</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Greener Calgary Project. All rights reserved.</p>
+  </footer>
+</body>
+</html>
